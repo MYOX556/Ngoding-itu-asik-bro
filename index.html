@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio GFX - Ghathafan Yusuf</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #0f0f1a, #001f2f);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(90deg, #00ffcc, #448aff);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #000;
+    }
+
+    header p {
+      margin: 0.3rem 0;
+      color: #111;
+      font-weight: bold;
+    }
+
+    section.about {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      background-color: rgba(0,0,0,0.2);
+      border-left: 5px solid #00ffc8;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+
+    section.about h2 {
+      color: #00ffcc;
+      margin-bottom: 0.5rem;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 15px;
+      overflow: hidden;
+      width: 300px;
+      transform: translateY(50px);
+      opacity: 0;
+      transition: all 1s ease;
+      box-shadow: 0 0 20px rgba(0,255,255,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .card .caption {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .card .caption h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: #00e6ff;
+    }
+
+    .card .caption p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #000;
+      color: #999;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Portofolio Editor GFX</h1>
+    <p>Nuansa Zenless Zone Zero × Blue Archive</p>
+  </header>
+
+  <section class="about">
+    <h2>Tentang Saya</h2>
+    <p><strong>Nama:</strong> Ghathafan Yusuf</p>
+    <p><strong>Kelas:</strong> X PPLG 3</p>
+    <p><strong>Jurusan:</strong> Pengembangan Perangkat Lunak dan Game</p>
+    <p><strong>Keahlian:</strong> Desain GFX, UI Poster Anime, Editing Visual Game</p>
+  </section>
+
+  <section class="gallery">
+    <!-- ANBY Poster -->
+    <div class="card" id="anbyCard">
+      <img src="Proyek Baru [17FD117].png" alt="ANBY - Zenless Zone Zero">
+      <div class="caption">
+        <h2>ANBY</h2>
+        <p>Zenless Zone Zero Poster GFX</p>
+      </div>
+    </div>
+
+    <!-- KAYOKO Poster -->
+    <div class="card" id="kayokoCard">
+      <img src="Proyek Baru 23 [F3215FD].png" alt="Kayoko - Blue Archive">
+      <div class="caption">
+        <h2>ONIKATA KAYOKO</h2>
+        <p>Blue Archive Poster GFX</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Ghathafan Yusuf | GFX Portfolio | PPLG 3 
+  </footer>
+
+  <script>
+    window.addEventListener('load', () => {
+      document.getElementById('anbyCard').classList.add('show');
+      setTimeout(() => {
+        document.getElementById('kayokoCard').classList.add('show');
+      }, 400);
+    });
+  </script>
+
+</body>
+</html>
